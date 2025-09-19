@@ -1,0 +1,27 @@
+/dts-v1/;
+/plugin/;
+/ {
+        compatible = "rockchip,rk3566";
+
+        fragment@0 {
+            target = <&dsi0>;
+            __overlay__ {
+                    status = "okay";
+                    panel@0 {
+                        rpi_7inch-panel-exist;
+                    };
+            };
+        };
+        fragment@1 {
+            target = <&dsi0_in_vp1>;
+            __overlay__ {
+                    status = "okay";
+            };
+        };
+        fragment@2 {
+            target = <&i2c4>;
+            __overlay__ {
+                    status = "okay";
+            };
+        };
+};
