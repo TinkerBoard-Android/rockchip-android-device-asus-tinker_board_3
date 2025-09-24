@@ -15,6 +15,10 @@ on boot
     chown system shell /sys/devices/platform/gpio-fan/hwmon/hwmon2/fan_power
     chown system shell /sys/devices/platform/gpio-fan/hwmon/hwmon2/fan_speed
 
+    # For backlight control
+	chown system system /sys/class/backlight/panel_backlight-0/brightness
+	chown system system /sys/class/backlight/panel_backlight-1/brightness
+
     chmod 0755 /sys/devices/platform/gpio-fan/hwmon
     chmod 0755 /sys/devices/platform/gpio-fan/hwmon/hwmon2
     chmod 0444 /sys/devices/platform/gpio-fan/hwmon/hwmon2/name
