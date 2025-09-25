@@ -141,6 +141,10 @@ PRODUCT_COPY_FILES += \
 BOARD_SEPOLICY_DIRS += \
     device/asus/tinker_board_3/sepolicy/led
 
+# Touch
+PRODUCT_COPY_FILES += \
+    device/asus/tinker_board_3/touch/fts_ts.idc:system/usr/idc/fts_ts.idc
+
 # ppid
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/ppid/ppid.sh:$(TARGET_COPY_OUT_VENDOR)/bin/ppid.sh
