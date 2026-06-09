@@ -16,5 +16,5 @@ cc_prebuilt_library_shared {
     },
     allow_undefined_symbols: true,
     check_elf_files: false,
-    enabled: true,
+    enabled: false,
 }
