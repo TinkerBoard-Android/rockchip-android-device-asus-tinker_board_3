@@ -1,0 +1,10 @@
+# for power manager
+/vendor/bin/cpu_gpu_utility.sh                  u:object_r:cpu_gpu_utility_exec:s0
+
+# for device
+/dev/block/by-name/splash                       u:object_r:splash_block_device:s0
+
+# proc/driver/rtc
+/proc/driver/rtc    u:object_r:proc_driver_rtc:s0
+
+/vendor/bin/db_property_setting.sh		u:object_r:db_property_setting_exec:s0

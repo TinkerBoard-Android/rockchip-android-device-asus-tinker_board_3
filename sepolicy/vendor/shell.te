@@ -1,0 +1,1 @@
+allow shell proc_driver_rtc:file { open read };
