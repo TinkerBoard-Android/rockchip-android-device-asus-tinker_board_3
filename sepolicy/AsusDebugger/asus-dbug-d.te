@@ -22,7 +22,7 @@ allow asus-dbug-d socket_device:sock_file create;
 
 # property
 #allow asus-dbug-d asusdbug_prop:property_service set;#android 12
-allow asus-dbug-d vendor_system_public_prop:property_service set;
+#allow asus-dbug-d vendor_system_public_prop:property_service set; #android 14, removed in android 16
 
 allow asus-dbug-d init:unix_stream_socket connectto;
 #allow asus-dbug-d media_rw_data_file:dir { create read write getattr open search add_name };
