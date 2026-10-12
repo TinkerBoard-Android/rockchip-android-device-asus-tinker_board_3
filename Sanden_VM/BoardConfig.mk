@@ -46,5 +46,3 @@ TARGET_2ND_CPU_VARIANT :=
 PRODUCT_FSTAB_TEMPLATE := device/asus/tinker_board_3/Sanden_VM/fstab.in
 
 TARGET_ROCKCHIP_PCBATEST := false
-
-BOARD_BLUETOOTH_BDROID_BUILDCFG_INCLUDE_DIR := device/asus/tinker_board_3/bluetooth
