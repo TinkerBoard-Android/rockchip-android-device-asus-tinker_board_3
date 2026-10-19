@@ -34,6 +34,11 @@ PRODUCT_KERNEL_CONFIG += tinker_board_3n.config
 endif
 
 BOARD_HAS_GPS := true
+# GPS comes from the Quectel modem (gnss@1.0 HIDL + the prebuilt gps.default.so copied by
+# Tinker_Board_3N.mk). Don't install RK's gnss-service.rk and gps.default (device_asus.mk):
+# RK's gps.default would be installed to the same vendor/lib64/hw/gps.default.so, and its
+# AIDL IGnss service would be preferred by the framework over the HIDL 1.0 service.
+BOARD_DISABLE_RK_GNSS := true
 
 #64-bit onlye
 DEVICE_IS_64BIT_ONLY := true

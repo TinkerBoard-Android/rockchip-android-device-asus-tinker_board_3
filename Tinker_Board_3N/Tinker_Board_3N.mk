@@ -61,7 +61,7 @@ PRODUCT_COPY_FILES += \
 DEVICE_MANIFEST_FILE += device/asus/tinker_board_3/gps/gps_manifest.xml
 
 BOARD_SEPOLICY_DIRS += \
-    device/asus/tinker_board_3/sepolicy_vendor/gps
+    device/asus/tinker_board_3/sepolicy/gps
 
 PRODUCT_PACKAGES += \
     android.hardware.gnss@1.0-impl android.hardware.gnss@1.0-service
