@@ -1,3 +1,0 @@
-libOpenCL.so
-libmraa.so
-libmraajava.so
