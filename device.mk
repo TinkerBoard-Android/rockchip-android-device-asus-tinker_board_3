@@ -64,13 +64,6 @@ PRODUCT_PROPERTY_OVERRIDES += \
                 persist.enable_task_snapshots=false \
                 ro.vendor.frameratelock=true
 
-BOARD_SEPOLICY_DIRS += \
-    device/asus/tinker_board_3/sepolicy/dtoverlay \
-    device/asus/tinker_board_3/sepolicy/AsusDebugger \
-    device/asus/tinker_board_3/sepolicy/vendor \
-    device/asus/tinker_board_3/sepolicy/media \
-    device/asus/tinker_board_3/sepolicy/system
-
 # Include thermal HAL module
 BOARD_ROCKCHIP_THERMAL := true
 $(call inherit-product, device/rockchip/common/modules/thermal.mk)
@@ -79,15 +72,6 @@ $(call inherit-product, device/rockchip/common/modules/thermal.mk)
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/kiosk/kiosk_set_do.sh:$(TARGET_COPY_OUT_SYSTEM)/bin/kiosk_set_do.sh
 
-BOARD_SEPOLICY_DIRS += \
-    device/asus/tinker_board_3/sepolicy/led
-
 # Touch
 PRODUCT_COPY_FILES += \
     device/asus/tinker_board_3/touch/fts_ts.idc:$(TARGET_COPY_OUT_SYSTEM)/usr/idc/fts_ts.idc
-
-BOARD_SEPOLICY_DIRS += \
-    device/asus/tinker_board_3/sepolicy/ppid
-
-BOARD_SEPOLICY_DIRS += \
-    device/asus/tinker_board_3/sepolicy/tty
